@@ -1,4 +1,4 @@
-## deathRates		
+## deathRates — https://github.com/aremt/linked-social-data-ru/blob/master/deathRates.csv		
 
 Данные из файла — http://demogr.nes.ru/images/uploads/DRc5a2015-2018.zip	
 
@@ -31,7 +31,7 @@
 * 80 — Возрастная группа 80-84	
 * 85 — Возрастная группа 85+	
 		
-## Причины смерти
+## Причины смерти — https://github.com/aremt/linked-social-data-ru/blob/master/deathRatesCauseDictionary.csv
 
 На этом листе коды причин смерти из NES + описания причин смерти из NES (из оригинальных ПДФ-файлов) + описания причин смерти из МКБ-10 + столбец моей группировки причин, добавленные для удобства работы		
 		
